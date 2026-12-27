@@ -1,5 +1,7 @@
 # Tixte Wrapper
 
+Tixte was sunset on December 5, 2026
+
 [![CI](https://github.com/UltiRequiem/tixte-js/actions/workflows/ci.yaml/badge.svg)](https://github.com/UltiRequiem/tixte-js/actions/workflows/ci.yaml)
 [![npm](https://img.shields.io/npm/v/@ultirequiem/tixte)](https://www.npmjs.com/package/@ultirequiem/tixte)
 
